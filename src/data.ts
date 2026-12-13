@@ -89,6 +89,9 @@ export const IMAGES = {
   colabaWalk1:
     `${import.meta.env.BASE_URL}Colaba.png`,
 
+  hamiltonStudioPortrait:
+    `${import.meta.env.BASE_URL}hamilton-studio-portrait.png`,
+
   colabaWalk2:
     'https://images.pexels.com/photos/16005633/pexels-photo-16005633.jpeg?auto=compress&cs=tinysrgb&w=940',
 
@@ -168,7 +171,7 @@ export const NOTEBOOK_ENTRIES: NotebookEntry[] = [
   {
     image: IMAGES.notebookStreet,
     text:
-      'The chaiwalla at Sprott Road corner has been here since before the pump opened. He doesn\'t have a nameboard. He doesn\'t need one. His kettle is the official starting bell of every walk.',
+      'The chaiwalla at Sprott Road corner has been here since before the studio opened. He doesn\'t have a nameboard. He doesn\'t need one. His kettle is the official starting bell of every walk.',
   },
   {
     image: IMAGES.notebookVendor,
@@ -191,32 +194,32 @@ export interface TimelineItem {
 
 export const TIMELINE_ITEMS: TimelineItem[] = [
   {
-    year: '1938',
-    title: 'The Art Deco Pump Opens',
-    image: '/Looking-up/karfule3.png',
+    year: '1928',
+    title: 'The Roaring Twenties Portrait Studio Opens',
+    image: `${import.meta.env.BASE_URL}hamilton-studios-exterior.png`,
     text:
-      'Karfule opens for business on October 3, 1938, on Sprott Road in Ballard Estate. Built by Gabriel Sequeira and designed by architect Gajanan B. Mhatre through Architecture Studio, the station takes its distinctive Art Deco form: an octagonal central kiosk beneath a cantilevered cement canopy.',
+      'Founded by textile magnate Sir Victor Sassoon inside the stone corridors of Ballard Estate’s E.D. Sassoon Building. Built to serve Bombay’s elite, British officers, and travelers arriving via the nearby docks, it featured classic European studio lighting, hand-painted backdrops, and mahogany large-format cameras.',
   },
   {
-    year: '1938',
-    title: 'Built for a Growing Bombay',
-    image: '/Looking-up/karfule2.png',
+    year: '1940s',
+    title: 'Documenting a Nation in Transition',
+    image: `${import.meta.env.BASE_URL}hamilton-studios-archive.png`,
     text:
-      'The pump arrives in the middle of Ballard Estate, one of Bombay’s great commercial districts, close to the docks and surrounded by the city’s shipping and trading life. Its streamlined architecture belongs to a Bombay that is becoming increasingly modern.',
+      'During World War II and the years leading up to Independence, the studio captured both the powerful and the everyday, from the iconic formal portrait of Dr. B.R. Ambedkar to thousands of ordinary citizens getting passport photos stamped before boarding ships at Ballard Pier to start new lives abroad.',
   },
   {
-    year: '1978',
-    title: 'From Caltex to HPCL',
-    image: '/Looking-up/karfule1.png',
+    year: '1957',
+    title: 'A Generational Handover',
+    image: `${import.meta.env.BASE_URL}hamilton-studios-interior.png`,
     text:
-      'Fuel was originally supplied by Caltex. In 1978, Hindustan Petroleum took over the supply. The pump continued operating through the change, retaining much of its original Art Deco character.',
+      'Ownership passed to photographer Ranjit Madhavji, who kept the studio’s analog craft and slow-paced portraiture alive as Bombay modernized.',
   },
   {
     year: 'Today',
-    title: 'Where the Ballard Estate Walk Ends',
-    image: '/Looking-up/karfule4.png',
+    title: 'A Living 600,000-Negative Archive',
+    image: `${import.meta.env.BASE_URL}hamilton-studios-interior-archive.png`,
     text:
-      'Karfule is still operating and remains a family-run petrol pump. For Daniel, it is also the final point of the Ballard Estate walk — where the buildings, streets and stories of 400001 eventually lead back to the pump.',
+      'Still operating in its original space under Ranjit’s daughter, Ajita Madhavji, the studio houses over 600,000 glass-plate and celluloid negatives, now being digitized in partnership with the British Library and UCLA, alongside functioning vintage cameras.',
   },
 ]
 
@@ -258,11 +261,11 @@ export const PORTRAITS: PortraitEntry[] = [
   },
   {
     name: 'Mr. Patel, Typewriter Clinic',
-    location: 'Picked up from / dropped at Karfule Petrol Pump',
+    location: 'Picked up from / dropped at Hamilton Studios',
     image: IMAGES.typewriter,
     colorImage: IMAGES.typewriter2,
     note:
-      'Mr. Patel sits at a desk with a black briefcase on the floor beside him, working on a typewriter with the Karfule heritage board visible behind him. I got in touch with him through Bejon Madon, whose family started \'General Office Typewriters\' and used to repair them back in the day. After replacing a few springs and the ribbon, the typewriter was clicking again. Don\'t miss his cool briefcase. If anyone has an old typewriter they need repaired or serviced, it can be dropped off at Karfule, and I can ask Mr. Patel to come and have a look at it.',
+      'Mr. Patel sits at a desk with a black briefcase on the floor beside him, working on a typewriter with the Hamilton Studios heritage board visible behind him. I got in touch with him through Bejon Madon, whose family started \'General Office Typewriters\' and used to repair them back in the day. After replacing a few springs and the ribbon, the typewriter was clicking again. Don\'t miss his cool briefcase. If anyone has an old typewriter they need repaired or serviced, it can be dropped off at Hamilton Studios, and I can ask Mr. Patel to come and have a look at it.',
   },
   {
     name: 'Kishore, Magnetwalla',
@@ -295,7 +298,7 @@ export const WALK_CHECKPOINTS: Record<
     {
       image: IMAGES.facadeBw,
       caption:
-        'Sprott Road — the pump, the starting point.',
+        'Sprott Road — Hamilton Studios, the starting point.',
     },
     {
       image: IMAGES.facadeUp,
@@ -352,7 +355,7 @@ export interface UpcomingWalk {
 
 export const UPCOMING_WALKS: UpcomingWalk[] = [
   {
-    name: 'Looking Up in Ballard Estate',
+    name: 'A Minute More in Ballard Estate',
     date: 'Sat, 9 Aug 2026',
     time: '8:00 AM',
     spots: 12,
@@ -361,10 +364,10 @@ export const UPCOMING_WALKS: UpcomingWalk[] = [
       'Trace the streamline moderne canopies and hidden corbels of Bombay\'s most disciplined precinct.',
     duration: '2.5 hours',
     meetingPoint:
-      'Karfule Petrol Pump, Sprott Road',
+      'Hamilton Studios, Sprott Road',
   },
   {
-    name: 'Looking Up in Colaba',
+    name: 'A Minute More in Colaba',
     date: 'Sun, 17 Aug 2026',
     time: '7:30 AM',
     spots: 8,
@@ -373,7 +376,7 @@ export const UPCOMING_WALKS: UpcomingWalk[] = [
       'From the Causeway to the Gateway — the people and facades that make pin code 400001 feel unchanged.',
     duration: '3 hours',
     meetingPoint:
-      'Karfule Petrol Pump, Sprott Road',
+      'Hamilton Studios, Sprott Road',
   },
   {
     name: 'Looking Out at Sea',
@@ -385,7 +388,7 @@ export const UPCOMING_WALKS: UpcomingWalk[] = [
       'A sunset walk tracing Bombay\'s waterfront — from the docks to the sea wall, where the city meets the Arabian.',
     duration: '2 hours',
     meetingPoint:
-      'Karfule Petrol Pump, Sprott Road',
+      'Hamilton Studios, Sprott Road',
   },
 ]
 
@@ -403,7 +406,7 @@ export interface ArchiveWalk {
 
 export const ARCHIVE_WALKS: ArchiveWalk[] = [
   {
-    name: 'Looking Up in Colaba',
+    name: 'A Minute More in Colaba',
     date: '14 June 2026',
     image: IMAGES.archive1,
     fieldNote:
@@ -419,7 +422,7 @@ export const ARCHIVE_WALKS: ArchiveWalk[] = [
     category: 'Looking Out at Sea',
   },
   {
-    name: 'Looking Up in Ballard Estate',
+    name: 'A Minute More in Ballard Estate',
     date: '3 May 2026',
     image: IMAGES.facadeBw,
     fieldNote:
@@ -435,9 +438,9 @@ export const ARCHIVE_WALKS: ArchiveWalk[] = [
     category: 'Special Walks',
   },
   {
-    name: 'Looking Up in Colaba',
+    name: 'A Minute More in Colaba',
     date: '28 Mar 2026',
-    image: IMAGES.colabaWalk1,
+    image: IMAGES.hamiltonStudioPortrait,
     fieldNote:
       'A cat followed us for six blocks. It knew the route better than I did.',
     category: 'Colaba',

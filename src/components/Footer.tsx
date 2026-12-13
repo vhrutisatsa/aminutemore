@@ -26,7 +26,7 @@ export function Footer() {
           marginBottom: '6px',
         }}
       >
-        Looking Up in Bombay
+        A Minute More in Bombay
       </div>
 
       <div
@@ -40,7 +40,7 @@ export function Footer() {
           marginBottom: '48px',
         }}
       >
-        Heritage Walks · Est. 1938
+        Heritage Walks · Est. 1928
       </div>
 
       {/* Contact */}
@@ -130,10 +130,10 @@ export function Footer() {
         </div>
 
         <a
-          href="https://www.instagram.com/karfule/"
+          href="https://www.instagram.com/chuckles.art.studio/"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Follow Karfule on Instagram"
+          aria-label="Follow Hamilton Studios on Instagram"
           style={{
             display: 'inline-flex',
             alignItems: 'center',
@@ -177,7 +177,7 @@ export function Footer() {
               textTransform: 'uppercase',
             }}
           >
-            @karfule
+            @AMinuteMore
           </span>
         </a>
       </div>
@@ -194,7 +194,7 @@ export function Footer() {
           textTransform: 'uppercase',
         }}
       >
-        Daniel Sequeira · Mumbai 400001 · {new Date().getFullYear()}
+        Anna Atkins · Mumbai 400001 · {new Date().getFullYear()}
       </div>
     </footer>
   )

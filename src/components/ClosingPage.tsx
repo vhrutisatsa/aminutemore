@@ -73,7 +73,7 @@ export function ClosingPage() {
           textTransform: 'uppercase',
         }}
       >
-        Daniel Sequeira · Looking Up in Bombay
+        Anna Atkins · A Minute More in Bombay
       </div>
     </section>
   )
