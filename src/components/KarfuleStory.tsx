@@ -1,15 +1,6 @@
 import { TIMELINE_ITEMS } from '../data'
 import { useInView } from '../hooks/useInView'
 
-const BASE = import.meta.env.BASE_URL
-
-const KARFULE_IMAGES = [
-  `${BASE}karfule3.png`,
-  `${BASE}karfule2.png`,
-  `${BASE}karfule1.png`,
-  `${BASE}karfule4.png`,
-]
-
 export function KarfuleStory() {
   const [ref, inView] = useInView<HTMLDivElement>()
 
@@ -48,7 +39,7 @@ export function KarfuleStory() {
             marginBottom: '12px',
           }}
         >
-          Karfule Petrol Pump
+          Hamilton Studios
         </h2>
 
         {/* Subtitle */}
@@ -66,7 +57,7 @@ export function KarfuleStory() {
             marginBottom: 'var(--space-xl)',
           }}
         >
-          Ballard Estate · Since 1938
+          Ballard Estate · Since 1928
         </p>
 
         <div style={{ position: 'relative' }}>
@@ -147,7 +138,7 @@ export function KarfuleStory() {
                   }}
                 >
                   <img
-                    src={KARFULE_IMAGES[i]}
+                    src={item.image}
                     alt={item.title}
                     className="square-img"
                     style={{

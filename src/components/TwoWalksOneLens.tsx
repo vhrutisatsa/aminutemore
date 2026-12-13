@@ -222,7 +222,7 @@ export function TwoWalksOneLens() {
                   fontSize: '32px',
                 }}
               >
-                Looking Up in Ballard Estate
+                A Minute More in Ballard Estate
               </h3>
 
               <p
@@ -238,7 +238,7 @@ export function TwoWalksOneLens() {
               >
                 Bombay's most disciplined precinct —
                 Deco canopies, Edwardian stone, and the
-                pump where it all begins.
+                studio where it all begins.
               </p>
             </button>
 
@@ -295,7 +295,7 @@ export function TwoWalksOneLens() {
                   fontSize: '32px',
                 }}
               >
-                Looking Up in Colaba
+                A Minute More in Colaba
               </h3>
 
               <p

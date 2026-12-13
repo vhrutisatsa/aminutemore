@@ -5,19 +5,19 @@ const BLUE = '#006EAF'
 const TEAL = '#008F8A'
 
 const TICKER_ITEMS = [
-  'Karfule Petrol Pump, Sprott Road',
-  'Est. 1938',
-  'DANIEL SEQUEIRA',
+  'Hamilton Studios, Sprott Road',
+  'Est. 1928',
+  'ANNA ATKINS',
   'HERITAGE WALKS · MUMBAI 400001',
 ]
 
 const MENU_ITEMS = [
   {
-    label: 'Looking Up in Ballard Estate',
+    label: 'A Minute More in Ballard Estate',
     target: 'ballard',
   },
   {
-    label: 'Looking Up in Colaba',
+    label: 'A Minute More in Colaba',
     target: 'colaba',
   },
   {
@@ -40,12 +40,12 @@ const SLIDES = [
     caption: 'Ballard Estate',
   },
   {
-    image: `${import.meta.env.BASE_URL}Colaba.png`,
-    caption: 'Colaba',
+    image: IMAGES.hamiltonStudioPortrait,
+    caption: 'Archival portrait at Hamilton Studios',
   },
   {
     image: IMAGES.closingSky,
-    caption: 'Looking up in Bombay',
+    caption: 'A Minute More in Bombay',
   },
 ]
 
@@ -131,7 +131,7 @@ export function CoverPage() {
 
     /*
       Walks & Field Notes should open
-      Daniel's Walk Journal directly
+      Anna's Walk Journal directly
       on the Archive tab.
 
       WalksBooking listens for this event
@@ -499,7 +499,7 @@ export function CoverPage() {
             margin: 0,
           }}
         >
-          Looking Up
+          A Minute More
         </h1>
 
         <h1

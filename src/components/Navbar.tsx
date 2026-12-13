@@ -4,12 +4,12 @@ const BASE = import.meta.env.BASE_URL
 
 const NAV_LINKS = [
   {
-    label: 'Looking Up in Ballard Estate',
+    label: 'A Minute More in Ballard Estate',
     target: 'ballard',
     image: `${BASE}ballard-estate.png`,
   },
   {
-    label: 'Looking Up in Colaba',
+    label: 'A Minute More in Colaba',
     target: 'colaba',
     image: `${BASE}new-colaba-image.png`,
   },
@@ -117,7 +117,7 @@ export function Navbar() {
             cursor: 'pointer',
           }}
         >
-          Daniel Sequeira
+          Anna Atkins
         </button>
 
         <ul className="nav-links">

@@ -52,7 +52,7 @@ function BookingModal({
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
 
-    const message = `Hello Daniel, I'd like to reserve a spot on your walk.
+    const message = `Hello Anna, I'd like to reserve a spot on your walk.
 
 Walk: ${walk.name}
 Date: ${walk.date}
@@ -178,7 +178,7 @@ Looking forward to it!`
             }}
           >
             Opens WhatsApp with your details
-            pre-filled. Daniel will confirm your
+            pre-filled. Anna will confirm your
             spot.
           </p>
         </form>
@@ -288,7 +288,7 @@ export function WalksBooking() {
             marginBottom: 'var(--space-lg)',
           }}
         >
-          Daniel's Walk Journal
+          Anna's Walk Journal
         </h2>
 
         <div
@@ -507,12 +507,12 @@ export function WalksBooking() {
                 Custom group bookings,
                 school walks, corporate
                 heritage sessions —
-                write to Daniel directly.
+                write to Anna directly.
               </p>
 
               <a
                 href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-                  "Hello Daniel, I'd like to enquire about a private walk."
+                  "Hello Anna, I'd like to enquire about a private walk."
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -521,7 +521,7 @@ export function WalksBooking() {
                   textDecoration: 'none',
                 }}
               >
-                Write to Daniel →
+                Write to Anna →
               </a>
             </div>
           </div>
