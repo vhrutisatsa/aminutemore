@@ -2,6 +2,7 @@ import { Navbar } from './components/Navbar'
 import { CoverPage } from './components/CoverPage'
 import { FieldNotebook } from './components/FieldNotebook'
 import { KarfuleStory } from './components/KarfuleStory'
+import { AudioWalkGuide } from './components/AudioWalkGuide'
 import { FourHundredOne } from './components/FourHundredOne'
 import { TwoWalksOneLens } from './components/TwoWalksOneLens'
 import { WalksBooking } from './components/WalksBooking'
@@ -26,6 +27,10 @@ function App() {
       <div id="story">
         <KarfuleStory />
       </div>
+
+      <div className="divider">• • •</div>
+
+      <AudioWalkGuide />
 
       <div className="divider">• • •</div>
 
